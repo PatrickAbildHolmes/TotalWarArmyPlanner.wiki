@@ -15,7 +15,7 @@ Main screens:
 * Race/faction selector, also acting as landing page.
 * Army selection tool. Initially just The Empire.
 
-Figma UI sketch:
-<img width="1920" height="920" alt="Army Planner - Campaign Mode - Empire" src="https://github.com/user-attachments/assets/864d77d0-8f44-49e4-9513-298a56a6b18f" />
+Figma UI sketch: <br>
+<img width="960" height="460" alt="Army Planner - Campaign Mode - Empire" src="https://github.com/user-attachments/assets/864d77d0-8f44-49e4-9513-298a56a6b18f" />
 
-<img width="1920" height="920" alt="Army Planner - MP Mode - Empire" src="https://github.com/user-attachments/assets/ec34ffed-27b4-4562-ac00-17753f82f49b" />
+<img width="960" height="460" alt="Army Planner - MP Mode - Empire" src="https://github.com/user-attachments/assets/ec34ffed-27b4-4562-ac00-17753f82f49b" />
