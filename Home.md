@@ -1,25 +1,24 @@
 # Roadmap:
-1. Architecture [Done]
-2. Sketch ArmyPLannerUI [Done]
-3. GitHub Actions CI/CD
-4. NGINX configuration
-5. Frontend - Basic class/component structure
-6. Frontend - Unit Roster
-7. Frontend - Unit hightlight & unit-to-army-insertion
-8. Frontend - Unit stat window
-9. Backend  - Data structure
-11. Backend  - Database abstraction layer 
+1.  Architecture [Done]
+2.  Sketch ArmyPLannerUI [Done]
+3.  GitHub Actions CI/CD [Done]
+4.  Frontend - Basic class/component structure
+5.  Frontend - Unit Roster
+6.  Frontend - Unit hightlight & unit-to-army-insertion
+7.  Frontend - Unit stat window
+8.  Backend  - Data structure
+9.  Backend  - Database abstraction layer 
 10. Frontend - API for unit information 
-12. Backend - API for unit information
-13. Database - MongoDB setup
-14. Database - (Empire) unit data import
-15. About-page
-16. Sketch RaceFactionSelectionUI
-17. Frontend - RaceSelectionPage
-18. Feature - Veterancy
-19. Feature - Lord/Hero Gear, Mount and Variant selection
-20. Feature - Campaign Mode (RedLine, Landmarks, Faction, LL, BattleDifficulty, CampaignDifficulty & Armies)
-21. Import/Add the other races (Starting with Dwarfs, Cathay...)
+11. Backend  - API for unit information
+12. Database - SQL schema
+13. Database - (Empire) unit data import
+14. About-page
+15. Sketch RaceFactionSelectionUI
+16. Frontend - RaceSelectionPage
+17. Feature - Veterancy
+18. Feature - Lord/Hero Gear, Mount and Variant selection
+19. Feature - Campaign Mode (RedLine, Landmarks, Faction, LL, BattleDifficulty, CampaignDifficulty & Armies)
+20. Import/Add the other races (Starting with Dwarfs, Cathay...)
 
 ## Main screens: 
 * Army selection tool. Initially just The Empire.
